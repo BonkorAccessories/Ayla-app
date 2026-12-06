@@ -23,7 +23,7 @@ restent sur ton PC.
     <td align="center"><img src="captures/3-voix.png" alt="Paramètres Voix : son, volume, réponse à voix haute, écoute « Wake up Ayla », choix de la voix" width="360"><br><b>La voix</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="captures/4-comptes-google.png" alt="Paramètres Comptes : bouton Importer le fichier Google et guide en 8 étapes" width="360"><br><b>Gmail et Agenda</b></td>
+    <td align="center"><img src="captures/4-comptes-google.png" alt="Paramètres Comptes : bouton Importer le fichier Google et guide en 6 étapes" width="360"><br><b>Gmail et Agenda</b></td>
     <td align="center"><img src="captures/5-confidentialite.png" alt="Paramètres Confidentialité : interrupteurs Micro, Caméra (coupée) et Lecture de l'écran" width="360"><br><b>La confidentialité</b></td>
   </tr>
 </table>
@@ -125,25 +125,25 @@ puissant : c'est plus lent qu'une IA en ligne.
 ## 📧 Connecter Gmail et Google Agenda (facultatif)
 
 Ayla marche très bien sans. Pour les mails et l'agenda, chaque personne crée
-**son propre accès Google** (gratuit, environ 15 minutes, une seule fois) : tes
-mails ne passent ainsi par le projet de personne d'autre.
+**son propre accès Google** (gratuit, environ 5 minutes, une seule fois) : tes
+mails ne passent ainsi par le projet de personne d'autre. Google appelle ça le
+**mode personnel** : pas de validation, pas d'écran « application non validée »,
+et la connexion n'expire pas.
 
-1. Ouvre [console.cloud.google.com](https://console.cloud.google.com) avec ton
-   compte Google et crée un projet (nom : Ayla).
-2. Menu **API et services > Bibliothèque** : active **Gmail API** et
+1. Ouvre [console.cloud.google.com/auth/overview/personal](https://console.cloud.google.com/auth/overview/personal)
+   avec **le compte Google dont Ayla lira les mails** : seul ce compte pourra s'y
+   connecter.
+2. Type d'application **Application de bureau**, coche **J'accepte le Règlement
+   sur les données utilisateur...**, puis **Continuer**. Le projet
+   `personal-mode-app` est créé tout seul.
+3. Clique **Télécharger au format JSON** avant de fermer la fenêtre : on ne peut
+   plus le télécharger ensuite. Garde ce fichier pour toi.
+4. Menu **API et services > Bibliothèque** : active **Gmail API** et
    **Google Calendar API**.
-3. Menu **Google Auth Platform > Branding** (ou **Commencer**) : nom Ayla, ton
-   adresse mail, type **Externe**, puis **Créer**.
-4. Dans **Audience**, clique **Publier l'application** (sinon la connexion
-   expire tous les 7 jours).
-5. **Clients > Créer un client**, type **Application de bureau**.
-6. Télécharge le fichier JSON, puis dans Ayla : **Paramètres > Comptes >
-   Importer le fichier Google**.
-7. Ajoute un compte, coche **Mail** et/ou **Calendrier**, puis **Authentifier**.
-   Google dira « application non validée » : c'est normal, c'est ta propre
-   application. Clique **Paramètres avancés** puis **Accéder à Ayla**.
-8. **« Erreur 403 : access_denied »** ? Publie l'application (étape 4), ou ajoute
-   ton adresse Gmail complète dans **Audience > Utilisateurs tests**.
+5. Dans Ayla : **Paramètres > Comptes > Importer le fichier Google**, choisis ce
+   fichier.
+6. Ajoute un compte, coche **Mail** et/ou **Calendrier**, puis **Authentifier**
+   avec le même compte Google.
 
 Le même guide est dans Ayla (Paramètres > Comptes > « Comment obtenir ce fichier ? »).
 
