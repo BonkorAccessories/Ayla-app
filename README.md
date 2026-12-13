@@ -15,7 +15,7 @@ restent sur ton PC.
 
 ## 📸 Aperçu
 
-<p align="center"><img src="captures/1-accueil.png" alt="Écran d'accueil d'Ayla : logo, salutation et quatre suggestions (briefing, mails, agenda, rappels), barre de saisie avec trombone et micro" width="720"></p>
+<p align="center"><img src="captures/1-accueil.png" alt="Écran d'accueil d'Ayla sur le fond animé J.A.R.V.I.S. : cadran holographique avec les vraies infos du PC (processeur, mémoire, réseau, batterie), salutation, quatre suggestions et barre de saisie en verre" width="720"></p>
 
 <table>
   <tr>
@@ -23,7 +23,7 @@ restent sur ton PC.
     <td align="center"><img src="captures/3-voix.png" alt="Paramètres Voix : son, volume, réponse à voix haute, écoute « Wake up Ayla », choix de la voix" width="360"><br><b>La voix</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="captures/4-comptes-google.png" alt="Paramètres Comptes : bouton Importer le fichier Google et guide en 6 étapes" width="360"><br><b>Gmail et Agenda</b></td>
+    <td align="center"><img src="captures/4-comptes-google.png" alt="Paramètres Comptes : bouton Importer le fichier Google et guide en 8 étapes" width="360"><br><b>Gmail et Agenda</b></td>
     <td align="center"><img src="captures/5-confidentialite.png" alt="Paramètres Confidentialité : interrupteurs Micro, Caméra (coupée) et Lecture de l'écran" width="360"><br><b>La confidentialité</b></td>
   </tr>
 </table>
@@ -45,6 +45,8 @@ restent sur ton PC.
   après ton accord).
 - **Maison** : piloter la box Android TV et certaines TV (volume, chaînes,
   pause...).
+- **Ton style** : 5 fonds animés inspirés des films d'IA (J.A.R.V.I.S. avec les
+  vraies infos de ton PC, hologramme, Tron, I, Robot, Matrix), verre réglable.
 - **Mémoire** : Ayla retient ce que tu lui demandes de retenir (tes
   préférences, tes proches...), et tu peux tout voir et effacer.
 
