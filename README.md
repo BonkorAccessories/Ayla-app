@@ -15,7 +15,7 @@ restent sur ton PC.
 
 ## 📸 Aperçu
 
-<p align="center"><img src="captures/1-accueil.png" alt="Écran d'accueil d'Ayla sur le fond animé J.A.R.V.I.S. : cadran holographique avec les vraies infos du PC (processeur, mémoire, réseau, batterie), salutation, quatre suggestions et barre de saisie en verre" width="720"></p>
+<p align="center"><img src="captures/1-accueil.png" alt="Écran d'accueil d'Ayla sur le fond animé Orbite : logo au centre entouré d'anneaux qui montrent les vraies infos du PC (processeur, mémoire, disques, réseau), salutation, quatre suggestions et barre de saisie en verre" width="720"></p>
 
 <table>
   <tr>
@@ -45,8 +45,8 @@ restent sur ton PC.
   après ton accord).
 - **Maison** : piloter la box Android TV et certaines TV (volume, chaînes,
   pause...).
-- **Ton style** : 5 fonds animés inspirés des films d'IA (J.A.R.V.I.S. avec les
-  vraies infos de ton PC, hologramme, Tron, I, Robot, Matrix), verre réglable.
+- **Ton style** : 3 fonds animés qui affichent les vraies infos de ton PC
+  (Orbite, Sphère, Aurore) ou une grille sobre, verre réglable.
 - **Mémoire** : Ayla retient ce que tu lui demandes de retenir (tes
   préférences, tes proches...), et tu peux tout voir et effacer.
 
