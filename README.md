@@ -43,6 +43,8 @@ restent sur ton PC.
   Excel, CSV ou une image.
 - **Écran et caméra** : lire le texte de l'écran, décrire une image (toujours
   après ton accord).
+- **Applis et web** : ouvrir une appli installée, lancer une recherche, une vidéo
+  YouTube ou les résultats trouvés.
 - **Maison** : piloter la box Android TV et certaines TV (volume, chaînes,
   pause...).
 - **Ton style** : 3 fonds animés qui affichent les vraies infos de ton PC
@@ -52,10 +54,13 @@ restent sur ton PC.
 
 ## 🛡️ Toi d'abord
 
-- **Rien ne se fait sans toi** : envoyer un mail, supprimer quelque chose,
+- **Rien d'important ne se fait sans toi** : envoyer un mail, supprimer quelque chose,
   ouvrir un fichier, lire l'écran... Ayla affiche une carte et attend que tu
   cliques « Confirmer ». Un mail ou une page piégés ne peuvent pas la faire agir
   à ta place.
+- **Les petites actions vont vite** : créer un rappel, un rendez-vous, une note ou un
+  dossier, ouvrir une appli ou une vidéo, piloter la TV se font sans carte. La carte
+  revient dès qu'Ayla a lu un mail ou un document dans la conversation.
 - **Tes clés d'IA sont chiffrées** par Windows, sur ton PC, et ne sont jamais
   réaffichées.
 - **Micro, caméra, lecture de l'écran** : chacun a son interrupteur. La caméra
